@@ -81,6 +81,8 @@ Broad single tags hide massive variance. Below are 15 curated non-redundant dual
 
 Explore all 200+ dual-tag hybrids or intersect any 2–3 custom Steam tags live: **https://gamedataly.com/** · CSV: [`data/top_niches_summary.csv`](data/top_niches_summary.csv)
 
+<img width="1292" height="709" alt="Screenshot 2026-12-27 162603" src="https://github.com/user-attachments/assets/101f857c-2479-4032-b9cb-f0fad7385dbb" />
+
 ---
 
 ### 4. Visual Art Style Benchmarks (17 Styles, 2016–2026)
@@ -106,6 +108,7 @@ Explore all 200+ dual-tag hybrids or intersect any 2–3 custom Steam tags live:
 | [Minimalist](https://gamedataly.com/en/niche/minimalist) | 4,838 | **11.3%** | 2.6% | $471 | $3.99 | 0.981 | 17.0% |
 
 Interactive 17×20 Art Style × Gameplay Cross-Matrix: **https://gamedataly.com/en/art-style-benchmarks** · CSV: [`data/art_style_benchmarks_summary.csv`](data/art_style_benchmarks_summary.csv)
+<img width="1260" height="782" alt="Screenshot 2026-12-27 162651" src="https://github.com/user-attachments/assets/c08cd2fa-ea23-4122-ae15-5a7df73fe9b9" />
 
 ---
 

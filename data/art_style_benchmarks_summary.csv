@@ -1,0 +1,18 @@
+﻿art_slug,art_name_en,art_name_zh,sample_count,hit_100_pct,hit_1000_pct,median_gross_usd,top10_gross_usd,median_price_usd,gini,cjk_vol_share_pct,zh_vol_share_pct,ja_vol_share_pct,ko_vol_share_pct,live_report_url
+anime,Anime,动漫,6856,26.9,6.6,2557,125839,4.99,0.96,42.0,36.7,1.1,4.2,https://gamedataly.com/en/niche/anime
+isometric,Isometric,等角视角,1301,24.8,9.2,2053,334102,7.79,0.972,15.1,12.7,0.2,2.2,https://gamedataly.com/en/niche/isometric
+psychedelic,Psychedelic,迷幻,902,22.6,6.0,1597,70613,4.99,0.954,21.7,14.9,0.6,6.2,https://gamedataly.com/en/niche/psychedelic
+realistic,Realistic,拟真,3843,21.6,5.7,1571,111233,5.99,0.971,12.1,10.3,0.3,1.5,https://gamedataly.com/en/niche/realistic
+cyberpunk,Cyberpunk,赛博朋克,1053,20.6,6.6,898,191660,5.99,0.97,24.6,18.6,0.6,5.4,https://gamedataly.com/en/niche/cyberpunk
+hand-drawn,Hand-drawn,手绘,3299,20.4,4.8,1396,70293,4.99,0.986,24.4,21.9,0.5,2.0,https://gamedataly.com/en/niche/hand-drawn
+dark-fantasy,Dark Fantasy,黑暗奇幻,1955,18.2,6.3,906,141167,5.99,0.981,21.0,17.4,0.6,3.0,https://gamedataly.com/en/niche/dark-fantasy
+sci-fi,Sci-fi,科幻,5082,17.7,5.1,805,104709,5.99,0.973,18.1,15.0,0.5,2.6,https://gamedataly.com/en/niche/sci-fi
+pixel-graphics,Pixel Graphics,像素图形,11597,16.7,4.5,777,49618,4.99,0.982,17.5,14.2,0.5,2.8,https://gamedataly.com/en/niche/pixel-graphics
+retro,Retro,复古,6633,16.0,4.1,1036,50949,4.99,0.975,15.8,12.1,0.6,3.1,https://gamedataly.com/en/niche/retro
+cozy,Cozy,温馨惬意,2031,15.2,4.4,551,37159,4.99,0.964,10.0,8.4,0.1,1.5,https://gamedataly.com/en/niche/cozy
+2-5d,2.5D,2.5D,1468,15.2,4.6,718,60734,4.99,0.978,23.1,19.9,0.6,2.6,https://gamedataly.com/en/niche/2-5d
+2d,2D,2D,24988,14.7,3.7,579,38506,4.99,0.985,22.6,19.3,0.5,2.8,https://gamedataly.com/en/niche/2d
+stylized,Stylized,风格化,5967,14.0,3.4,607,40757,4.99,0.97,17.9,16.3,0.3,1.3,https://gamedataly.com/en/niche/stylized
+cartoony,Cartoony,卡通风格,4160,13.5,3.6,575,31295,4.99,0.984,19.0,17.1,0.3,1.6,https://gamedataly.com/en/niche/cartoony
+3d,3D,3D,14829,12.1,2.8,515,24756,4.99,0.977,14.5,13.0,0.3,1.2,https://gamedataly.com/en/niche/3d
+minimalist,Minimalist,极简主义,4838,11.3,2.6,471,14164,3.99,0.981,17.0,14.9,0.4,1.7,https://gamedataly.com/en/niche/minimalist

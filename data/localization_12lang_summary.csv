@@ -1,0 +1,13 @@
+﻿lang_code,language,review_volume_share_pct,mean_game_share_pct,median_positive_pct,score_diff_vs_en_pct,paired_games_n
+en,English (EN),46.16,47.76,91.0,0.0,1537
+zh,Simplified Chinese (ZH-CN),17.65,17.91,89.0,-1.0,1070
+ru,Russian (RU),10.06,8.62,91.0,0.0,1037
+es,Spanish (ES),4.3,2.06,96.0,3.0,646
+pt_br,Brazilian Portuguese (PT-BR),4.47,2.56,96.0,3.0,668
+de,German (DE),2.01,1.45,92.0,1.0,522
+fr,French (FR),1.57,0.92,93.0,1.0,433
+ja,Japanese (JA),0.41,0.38,89.5,-4.0,172
+ko,Korean (KO),2.26,1.48,91.0,-2.0,410
+zh_tw,Traditional Chinese (ZH-TW),0.91,0.67,93.0,0.0,284
+pl,Polish (PL),1.5,0.79,94.0,2.0,325
+tr,Turkish (TR),1.91,1.23,91.0,0.0,375
